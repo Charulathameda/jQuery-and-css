@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Demo</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $("#h1").mousedown(function() {
+                $("div")
+                    .text("Mouse down event triggered").show().fadeOut(2000);
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1 id="h1">Click and hold the mouse on this heading.</h1>
+    <div></div>
+</body>
+</html>

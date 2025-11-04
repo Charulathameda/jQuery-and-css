@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Demo</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        p {
+            color: red;
+            margin: 4px;
+        }
+        b {
+            color: blue;
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+</head>
+<body>
+
+<p></p>
+
+<select id="multiple" multiple="multiple">
+    <option selected="selected">multiple 1</option>
+    <option>multiple 2</option>
+    <option>multiple 3</option>
+</select>
+
+<script>
+    function displayVals() {
+        var singleValues = $("#multiple").val() || [];
+        $("p").html("<b>Multiple:</b> " + singleValues.join(", "));
+    }
+
+    
+    $("#multiple").change(displayVals);
+
+    displayVals();
+</script>
+
+</body>
+</html>

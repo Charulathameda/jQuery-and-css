@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Demo</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $("button").click(function(){
+                $("#dv1").fadeOut();           
+                $("#dv2").fadeOut("slow");     
+                $("#dv3").fadeOut(3000);       
+            });
+        });
+    </script>
+</head>
+<body>
+    <button>Click</button><br><br>
+
+
+    <div id="dv1" style="width:80px;height:80px;background-color:red;"></div>
+    <div id="dv2" style="width:80px;height:80px;background-color:green;"></div>
+    <div id="dv3" style="width:80px;height:80px;background-color:blue;"></div>
+</body>
+</html>

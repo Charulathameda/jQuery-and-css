@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Demo</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        p {
+            color: red;
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+</head>
+<body>
+    <select id="se" name="actors">
+        <option>uthappa</option>
+        <option selected="selected">kattapa</option>
+        <option>veerappa</option>
+        <option>bahubali</option>
+        <option>bhallala deva</option>
+        <option>awanthika</option>
+    </select>
+
+
+    <div id="result"></div>
+
+    <script>
+        $(document).ready(function() {
+            $("#se").change(function() {
+                $("#result").html("You selected: " + $(this).val());
+            });
+        });
+    </script>
+</body>
+</html>

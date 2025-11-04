@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Demo</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $("#h1").mouseenter(function() {
+                $("div").text("Mouse entered on heading").show();
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1 id="h1">Hover your mouse over this heading.</h1>
+    <div></div>
+</body>
+</html>

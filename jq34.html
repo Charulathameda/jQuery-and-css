@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Demo</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $("input").keydown(function() {
+                $(this).css("background-color", "green");
+            });
+            $("input").keyup(function() {
+                $(this).css("background-color", "violet");
+            });
+        });
+    </script>
+</head>
+<body>
+    Writing something: <input type="text">
+</body>
+</html>

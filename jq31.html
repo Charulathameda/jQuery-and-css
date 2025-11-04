@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Demo</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        span {
+            display: none;
+            color: blue;
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+</head>
+<body>
+    <p>
+        <input type="text">
+        <span>Focus start: write your name.</span>
+    </p>
+    <p>
+        <input type="password">
+        <span>Focus start: write your password.</span>
+    </p>
+
+    <script>
+        $(document).ready(function() {
+            $("input").focus(function() {
+                $(this).next("span")  
+                       .css("display", "inline")
+                       .fadeOut(2000);
+            });
+        });
+    </script>
+</body>
+</html>
